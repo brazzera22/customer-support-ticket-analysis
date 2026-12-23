@@ -1,0 +1,61 @@
+ticket_type,ticket_priority,ticket_status,total_tickets,avg_csat,avg_customer_age
+Billing inquiry,Critical,Closed,143,2.97,43.6
+Billing inquiry,Critical,Open,137,,44.6
+Billing inquiry,Critical,Pending Customer Response,140,,44.4
+Billing inquiry,High,Closed,135,3.1,44.3
+Billing inquiry,High,Open,134,,42.7
+Billing inquiry,High,Pending Customer Response,113,,43.4
+Billing inquiry,Low,Closed,133,3.08,44.7
+Billing inquiry,Low,Open,137,,44.0
+Billing inquiry,Low,Pending Customer Response,128,,42.6
+Billing inquiry,Medium,Closed,133,2.96,45.0
+Billing inquiry,Medium,Open,131,,46.3
+Billing inquiry,Medium,Pending Customer Response,170,,45.1
+Cancellation request,Critical,Closed,145,2.9,46.4
+Cancellation request,Critical,Open,134,,43.9
+Cancellation request,Critical,Pending Customer Response,144,,44.9
+Cancellation request,High,Closed,124,2.94,44.0
+Cancellation request,High,Open,151,,44.4
+Cancellation request,High,Pending Customer Response,123,,41.9
+Cancellation request,Low,Closed,105,3.21,45.2
+Cancellation request,Low,Open,143,,43.4
+Cancellation request,Low,Pending Customer Response,166,,43.8
+Cancellation request,Medium,Closed,142,3.11,42.9
+Cancellation request,Medium,Open,154,,45.0
+Cancellation request,Medium,Pending Customer Response,164,,42.8
+Product inquiry,Critical,Closed,144,2.9,44.4
+Product inquiry,Critical,Open,122,,43.5
+Product inquiry,Critical,Pending Customer Response,137,,42.9
+Product inquiry,High,Closed,131,3.21,44.9
+Product inquiry,High,Open,131,,44.7
+Product inquiry,High,Pending Customer Response,137,,42.3
+Product inquiry,Low,Closed,118,2.9,44.6
+Product inquiry,Low,Open,134,,42.3
+Product inquiry,Low,Pending Customer Response,146,,45.8
+Product inquiry,Medium,Closed,140,3.05,43.5
+Product inquiry,Medium,Open,145,,44.5
+Product inquiry,Medium,Pending Customer Response,156,,42.0
+Refund request,Critical,Closed,147,2.95,43.5
+Refund request,Critical,Open,153,,43.9
+Refund request,Critical,Pending Customer Response,144,,43.7
+Refund request,High,Closed,158,2.8,44.6
+Refund request,High,Open,136,,42.9
+Refund request,High,Pending Customer Response,154,,44.5
+Refund request,Low,Closed,150,3.08,44.7
+Refund request,Low,Open,131,,44.9
+Refund request,Low,Pending Customer Response,159,,44.3
+Refund request,Medium,Closed,141,2.91,44.2
+Refund request,Medium,Open,144,,42.4
+Refund request,Medium,Pending Customer Response,135,,43.6
+Technical issue,Critical,Closed,147,3.07,44.5
+Technical issue,Critical,Open,146,,43.4
+Technical issue,Critical,Pending Customer Response,146,,46.0
+Technical issue,High,Closed,157,2.9,43.6
+Technical issue,High,Open,152,,42.6
+Technical issue,High,Pending Customer Response,149,,46.8
+Technical issue,Low,Closed,138,3.01,43.3
+Technical issue,Low,Open,151,,41.6
+Technical issue,Low,Pending Customer Response,124,,44.5
+Technical issue,Medium,Closed,138,2.86,45.3
+Technical issue,Medium,Open,153,,44.2
+Technical issue,Medium,Pending Customer Response,146,,43.9

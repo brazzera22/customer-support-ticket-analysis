@@ -1,0 +1,13 @@
+ticket_channel,ticket_status,total_tickets,avg_csat
+Chat,Closed,674,3.08
+Chat,Open,685,
+Chat,Pending Customer Response,714,
+Email,Closed,720,2.96
+Email,Open,701,
+Email,Pending Customer Response,722,
+Phone,Closed,691,2.95
+Phone,Open,736,
+Phone,Pending Customer Response,705,
+Social media,Closed,684,2.97
+Social media,Open,697,
+Social media,Pending Customer Response,740,
